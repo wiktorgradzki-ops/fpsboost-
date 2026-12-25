@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsboost",
+  "version": "1.0.0",
+  "name": "FPS Boost (licznik na pokaz)",
+  "description": "Pokazuje udawany licznik FPS. Nie zmienia wydajnosci gry.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.fpsboost.FpsBoost"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
